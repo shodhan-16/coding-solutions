@@ -45,9 +45,9 @@ Output: [0,0,9,0,0]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 39 ms (beats 33.45%)  
-**Memory:** 21.3 MB (beats 28.24%)  
-**Submitted:** 2026-11-28T09:06:03.774Z  
+**Runtime:** 0 ms  
+**Memory:** 11.9 MB  
+**Submitted:** 2026-11-28T09:06:31.187Z  
 
 ```py
 class Solution(object):
