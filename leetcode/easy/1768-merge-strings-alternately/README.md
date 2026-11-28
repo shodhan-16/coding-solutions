@@ -58,9 +58,9 @@ merged: a p b q c   d
 ## Solution
 
 **Language:** Python  
-**Runtime:** 14 ms (beats 87.35%)  
-**Memory:** 12.1 MB (beats 86.71%)  
-**Submitted:** 2026-11-28T07:28:00.467Z  
+**Runtime:** 15 ms (beats 81.48%)  
+**Memory:** 12.2 MB (beats 44.03%)  
+**Submitted:** 2026-11-28T07:30:18.808Z  
 
 ```py
 class Solution(object):
