@@ -63,13 +63,13 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 260 ms (beats 95.78%)  
-**Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-11-28T10:14:12.835Z  
+**Runtime:** 89 ms  
+**Memory:** 0B  
+**Submitted:** 2026-11-29T07:21:58.244Z  
 
 ```sql
-SELECT name , population , area FROM World
-WHERE population >= 25000000 or area >= 3000000;
+SELECT name, population, area FROM World
+where area > 3000000 or population > 25000000;
 ```
 
 ---
