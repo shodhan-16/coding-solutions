@@ -55,13 +55,13 @@ Tweet 2 has length = 33. It is an invalid tweet.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 1497 ms (beats 5.00%)  
+**Runtime:** 666 ms (beats 56.61%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-02T06:25:34.274Z  
+**Submitted:** 2026-12-02T06:26:45.517Z  
 
 ```sql
 SELECT tweet_id from Tweets
-where length(content) > 15; 
+where char_length(content) > 15; 
 ```
 
 ---
